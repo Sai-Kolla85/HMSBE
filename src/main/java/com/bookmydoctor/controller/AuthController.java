@@ -45,7 +45,7 @@ public class AuthController {
     }
 
 
-    @GetMapping("displa")
+    @GetMapping("/displa")
     public String displa() {
         return "Working ";
     }
